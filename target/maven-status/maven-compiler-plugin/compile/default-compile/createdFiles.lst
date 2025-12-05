@@ -1,0 +1,5 @@
+com\liquid\onlinewater\controller\WaterController.class
+com\liquid\onlinewater\OnlineWaterSellApplication.class
+com\liquid\onlinewater\repository\WaterRepository.class
+com\liquid\onlinewater\service\WaterService.class
+com\liquid\onlinewater\entity\Water.class
